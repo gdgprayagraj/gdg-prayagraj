@@ -369,19 +369,9 @@ const VolunteerTeam = [
     imageUrl: "/volunteers/mukeshkumar.jpeg",
   },
   {
-    name: "Gargi Soni",
-    role: "United University",
-    imageUrl: "/volunteers/gargisoni.jpg",
-  },
-  {
     name: "Sakshi Pandey",
     role: "UIT",
     imageUrl: "/volunteers/sakshipandey.jpg",
-  },
-  {
-    name: "Ankur Tripathi",
-    role: "University of Allahabad",
-    imageUrl: "/volunteers/ankurtripathi.jpg",
   },
   {
     name: "Amit yadav",
@@ -389,19 +379,9 @@ const VolunteerTeam = [
     imageUrl: "/volunteers/amityadav.jpg",
   },
   {
-    name: "Sneha Gupta",
-    role: "United University",
-    imageUrl: "/volunteers/snehagupta.jpeg",
-  },
-  {
     name: "Sweety Gupta",
     role: "University of Allahabad",
     imageUrl: "/volunteers/sweetygupta.jpg",
-  },
-  {
-    name: "Shashank",
-    role: "SIET",
-    imageUrl: "/volunteers/shashank.jpg",
   },
   {
     name: "Atul Dwivedi",
